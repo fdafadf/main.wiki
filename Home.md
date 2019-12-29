@@ -14,7 +14,7 @@
 
 ### Neural Networks (Keras)
 
-### Neural Networks (ML.NNET)
+### Neural Networks (ML.NET)
 
 # Physics
 
