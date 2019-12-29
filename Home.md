@@ -17,8 +17,7 @@ Full game tree contains 549946 nodes but only 5478 unique nodes.
 `using TicTacToeMCTS = AI.MonteCarlo.MCTreeSearch<Games.TicTacToe.TicTacToeGame, Games.TicTacToe.GameState, Games.TicTacToe.GameAction, Games.TicTacToe.Player>;`
 
 `var currentState = new GameState();`<br/>
-`var mcts = `<br/>
-&nbsp;&nbsp;&nbsp;&nbsp;`new TicTacToeMCTS(TicTacToeGame.Instance, Player.Cross, currentState, seed: 0);`<br/>
+`var mcts = new TicTacToeMCTS(TicTacToeGame.Instance, Player.Cross, currentState, seed: 0);`<br/>
 `mcts.Round(1000);`<br/>
 `var bestActionInCurrentState = mcts.CurrentNode.Children.MaxItem(e => e.Value.Simulations).Key;`
 
