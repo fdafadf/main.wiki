@@ -6,6 +6,10 @@
 
 ## Solving Tic-Tac-Toe
 
+### Introduction
+
+Full game tree contains 549946 nodes but only 5478 unique nodes.
+
 ### Min-Max
 
 ### Monte Carlo
