@@ -16,10 +16,19 @@ Full game tree contains 549946 nodes but only 5478 unique nodes.
 
 `using TicTacToeMCTS = AI.MonteCarlo.MCTreeSearch<Games.TicTacToe.TicTacToeGame, Games.TicTacToe.GameState, Games.TicTacToe.GameAction, Games.TicTacToe.Player>;`
 
-`var currentState = new GameState();`<br/>
-`var mcts = new TicTacToeMCTS(TicTacToeGame.Instance, Player.Cross, currentState, seed: 0);`<br/>
+Getting the best move for Cross player after 1000 simulations from root node:
+
+`var rootState = new GameState();`<br/>
+`var mcts = new TicTacToeMCTS(TicTacToeGame.Instance, Player.Cross, rootState, seed: 0);`<br/>
 `mcts.Round(1000);`<br/>
-`var bestActionInCurrentState = mcts.CurrentNode.Children.MaxItem(e => e.Value.Simulations).Key;`
+`var bestAction = mcts.CurrentNode.Children.MaxItem(e => e.Value.Simulations).Key;`
+
+Getting the best move in position after two moves:
+
+`mcts.Move(new GameAction(1, 1));`<br/>
+`mcts.Move(new GameAction(0, 1));`<br/>
+`mcts.Round(1000);`<br/>
+`var bestAction = mcts.CurrentNode.Children.MaxItem(e => e.Value.Simulations).Key;`
 
 ### Neural Networks
 
