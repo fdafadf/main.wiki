@@ -34,6 +34,22 @@ Getting the best move in position after two moves:
 
 ### Neural Networks (Keras)
 
+**Generating Training Data**
+
+`var trainingData = TicTacToeNeuralIOGenerator.Instance.GetAllUniqueStates(TicTacToeNeuralIOLoader.InputFunctions.Bipolar, new TicTacToeMinMaxSeparatedProbabilitiesEvaluation());`
+
+_TicTacToeNeuralIOLoader.InputFunctions.Bipolar_ means every field will be converted to value from -1 to 1 (0 for empty field, -1 for nought, 1 for cross).
+
+_TicTacToeMinMaxSeparatedProbabilitiesEvaluation_ means the value for a game state will be calculated with min-max algorithm and probability (between 0 and 1) for win, lose or draw will be given separately.
+
+**Building Model**
+
+**Training Model**
+
+**Saving Model**
+
+**Loading Model**
+
 ### Neural Networks (ML.NET)
 
 **Training**
