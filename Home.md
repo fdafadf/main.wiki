@@ -36,6 +36,10 @@ Getting the best move in position after two moves:
 
 ### Neural Networks (ML.NET)
 
+**Training**
+
+**Prediction**
+
 # Physics
 
 ## Collisions
